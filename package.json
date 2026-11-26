@@ -55,7 +55,7 @@
     }
   },
   "license": "UNLICENSED",
-  "name": "preference-center",
+  "name": "interview-events-consent-api",
   "prisma": {
     "schema": "prisma/schema.prisma"
   },
