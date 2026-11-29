@@ -1,4 +1,4 @@
-# interview-events-consent-api
+# events-consent-api
 
 > A production-ready NestJS REST service and immutable audit log engine designed for managing GDPR-compliant user notification preferences, consent states, and historical consent change events with PostgreSQL and Prisma ORM.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`JobInterview_api-events` (internal package name `preference-center`) implements an event-driven consent management service designed for regulatory compliance (e.g., GDPR, CCPA). Rather than mutating user notification preferences in-place, the service models consent state modifications as an **Append-Only Event Log**. Every time a user opts into or out of a communication channel, an immutable `Event` record is stored with its associated `Consent` mutations.
+`events-consent-api` (internal package name `preference-center`) implements an event-driven consent management service designed for regulatory compliance (e.g., GDPR, CCPA). Rather than mutating user notification preferences in-place, the service models consent state modifications as an **Append-Only Event Log**. Every time a user opts into or out of a communication channel, an immutable `Event` record is stored with its associated `Consent` mutations.
 
 ### Domain Context
 * **Technical Interview Assignment:** Built as an engineering assessment showcasing modern TypeScript, modular NestJS architecture, declarative validation, relational data modeling, and robust database lifecycle management.
